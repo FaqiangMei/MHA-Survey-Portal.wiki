@@ -7,7 +7,7 @@ A: `docker-compose exec web rails db:reset`
 A: `docker-compose exec web rails test`
 
 **Q: Where are environment variables set?**  
-A: In `config/credentials.yml.enc` or a `.env` file
+A: See [Local Environment Variables](Local-Environment-Variables.md) for instructions on using encrypted credentials, `.env`, and shell exports.
 
 **Q: How do I add a new dependency?**  
 A: Add to `Gemfile`, then rebuild with `docker-compose build`
