@@ -12,8 +12,8 @@ Follow these steps to stand up the Health application locally, seed it with data
 ## 1. Clone the repository
 
 ```sh
-git clone https://github.com/FaqiangMei/Health.git
-cd Health
+git clone https://github.com/FaqiangMei/MHA-Survey-Portal.git
+cd MHA-Survey-Portal
 ```
 
 ## 2. Configure secrets & environment variables
