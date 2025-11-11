@@ -6,6 +6,8 @@ Welcome to the Health project Wiki! Use the navigation on the right to explore d
 
 - [Project Overview](Project-Overview.md)
 - [Getting Started](Getting-Started.md)
+- [Local Environment Variables](Local-Environment-Variables.md)
+- [Google OAuth Setup](Google-OAuth-Setup.md)
 - [Development Guide](Development-Guide.md)
 - [Features](Features.md)
 - [Code Documentation](Code-Documentation.md)
