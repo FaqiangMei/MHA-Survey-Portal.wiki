@@ -38,11 +38,9 @@ Health is a web application designed to [briefly describe the purpose, e.g., "ma
 
 ### Prerequisites
 
-- Ruby (version X.X.X)
-- Rails (version X.X.X)
-- PostgreSQL (or your database)
-- Node.js & Yarn
-- [Any other dependencies]
+- Docker (for local development)
+- [Optional] Docker Compose (if not included with Docker Desktop)
+- All Ruby and system dependencies are managed via Docker; see the `Gemfile` for a list of Ruby gems used by the project.
 
 ### Setup Instructions
 
@@ -52,15 +50,16 @@ Health is a web application designed to [briefly describe the purpose, e.g., "ma
    cd Health
    ```
 
-2. **Install dependencies:**
+2. **Build and start the application using Docker:**
    ```sh
-   bundle install
-   yarn install
+   docker-compose up --build
    ```
+   This will build the application image, install all dependencies (as specified in the `Gemfile`), and start all required services (including the database).
 
-3. **Set up the database:**
+3. **Set up the database (inside the running container):**
+   Open a new terminal and run:
    ```sh
-   rails db:setup
+   docker-compose exec web rails db:setup
    ```
 
 4. **Configure environment variables:**
@@ -69,11 +68,16 @@ Health is a web application designed to [briefly describe the purpose, e.g., "ma
 
 ### Running the Application
 
-- **Start the Rails server:**
-  ```sh
-  rails server
-  ```
-- Visit `http://localhost:3000` in your browser.
+- The Rails server will be running inside the Docker container. By default, it is accessible at `http://localhost:3000`.
+
+If you need to run Rails or other commands inside the container, use:
+```sh
+docker-compose exec web [command]
+```
+For example, to run tests:
+```sh
+docker-compose exec web rails test
+```
 
 ---
 
@@ -105,8 +109,8 @@ Health is a web application designed to [briefly describe the purpose, e.g., "ma
 
 ### Deployment
 
-- [Describe deployment process, e.g., Heroku, Docker, etc.]
-- Use `docker-compose up` for local Docker deployment
+- For local development, use Docker and Docker Compose as described above.
+- For production or staging deployment, refer to your cloud provider or deployment platform documentation. You may use Docker images built from this repository.
 
 ---
 
@@ -184,3 +188,7 @@ A: See the [Contributing](#contributing) section below.
 ---
 
 Feel free to expand each section with more details as your project evolves!
+
+---
+
+**Note:** All Ruby gem dependencies are listed in the `Gemfile`. System dependencies and service orchestration are managed by Docker Compose. You do not need to install Ruby, Rails, or PostgreSQL directly on your host machine for local development.
