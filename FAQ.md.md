@@ -10,7 +10,7 @@ A: `docker-compose exec web rails test`
 A: See [Local Environment Variables](Local-Environment-Variables.md) for instructions on using encrypted credentials, `.env`, and shell exports.
 
 **Q: What is the backup and recovery process?**  
-A: Review the schedules and restore steps in [System Administration](System-Administration.md).
+A: Review [Backup Plan](Backup-Plan.md) for policy details and [System Administration](System-Administration.md) for day-to-day procedures.
 
 **Q: How do I add a new dependency?**  
 A: Add to `Gemfile`, then rebuild with `docker-compose build`
