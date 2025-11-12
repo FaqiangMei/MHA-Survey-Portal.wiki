@@ -12,6 +12,9 @@ A: See [Local Environment Variables](Local-Environment-Variables.md) for instruc
 **Q: What is the backup and recovery process?**  
 A: Review [Backup Plan](Backup-Plan.md) for policy details and [System Administration](System-Administration.md) for day-to-day procedures.
 
+**Q: I lost my username or password—what should I do?**  
+A: The app relies on TAMU Google SSO. Confirm you can log in at [Google Workspace](https://workspace.google.com/) with your TAMU account; if you’re locked out, contact the campus IT help desk. Once Google access is restored, return to the app and sign in with “Sign in with Google.”
+
 **Q: How do I add a new dependency?**  
 A: Add to `Gemfile`, then rebuild with `docker-compose build`
 
