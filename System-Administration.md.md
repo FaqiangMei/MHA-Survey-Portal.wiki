@@ -4,6 +4,8 @@ Guidance for day-to-day maintenance of the Health application, including data ba
 
 ## Backup plan
 
+For detailed schedules, storage destinations, and restore drills, see the dedicated [Backup Plan](Backup-Plan.md).
+
 ### Production (Heroku)
 
 - **Primary database**: Heroku Postgres Standard-0 (or comparable) instance.
