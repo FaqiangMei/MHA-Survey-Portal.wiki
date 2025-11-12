@@ -15,6 +15,9 @@ A: Review [Backup Plan](Backup-Plan.md) for policy details and [System Administr
 **Q: I lost my username or password—what should I do?**  
 A: The app relies on TAMU Google SSO. Confirm you can log in at [Google Workspace](https://workspace.google.com/) with your TAMU account; if you’re locked out, contact the campus IT help desk. Once Google access is restored, return to the app and sign in with “Sign in with Google.”
 
+**Q: How do we migrate data from the old platform?**  
+A: Follow the extraction, transformation, and import workflow in [Data Migration](Data-Migration.md). Implement the suggested utilities before running imports in staging and production.
+
 **Q: How do I add a new dependency?**  
 A: Add to `Gemfile`, then rebuild with `docker-compose build`
 
