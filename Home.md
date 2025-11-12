@@ -12,6 +12,7 @@ Welcome to the Health project Wiki! Use the navigation on the right to explore d
 - [Features](Features.md)
 - [Code Documentation](Code-Documentation.md)
 - [System Administration](System-Administration.md)
+- [Backup Plan](Backup-Plan.md)
 - [FAQ](FAQ.md)
 - [Contributing](Contributing.md)
 - [Feedback](Feedback.md)
